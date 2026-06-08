@@ -12,7 +12,7 @@ OptiWealth is a full-stack web application that allows users to upload financial
 - Uses Google Gemini AI to analyze financial health
 - Clean modern React UI
 
----
+--- 
 
 ## 🧠 Tech Stack
 
